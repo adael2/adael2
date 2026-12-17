@@ -24,10 +24,9 @@ Junior SOC Analyst / Security Analyst / DFIR roles (remote).
 - Holmes CTF 2026 — 605th of 5637 teams
 
 ## 📌 Featured work
-- [Hack The Box write-ups](https://adael2.github.io/) — how I investigate and document findings
 - [Portfolio](https://adael2.github.io/)
 
 ## 📫 Contact
-[LinkedIn](https://www.linkedin.com/in/daniel-adalaid-carranza-alvarez-5bba6aa4/) · [Portfolio](https://adael2.github.io/)
+[LinkedIn](https://www.linkedin.com/in/daniel-adalaid-carranza-alvarez-5bba6aa4/) · [Mail](mailto:adita0898@gmail.com)
 
 🌎 Languages: Spanish (native) · English (IELTS B2)
